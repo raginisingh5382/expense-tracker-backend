@@ -1,0 +1,17 @@
+# Node modules folder
+node_modules/
+
+# Environment file (sensitive info)
+.env
+
+# Uploads folder (user uploaded images/docs - optional)
+uploads/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System files
+.DS_Store
+Thumbs.db
